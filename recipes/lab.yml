@@ -4,7 +4,7 @@ name: lab
 description: butrelinux testing environment
 
 base-image: ghcr.io/butrelinux/hyperscale
-image-version: lateset
+image-version: latest
 modules:
 
 # ideally this should be empty other than image-info and signing.  anything that goes in here should eventually end up on the main image
